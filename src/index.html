@@ -1,16 +1,642 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
     />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title><%= htmlWebpackPlugin.options.title %></title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
   </head>
   <body>
-    <img src="./img/webpack.svg" alt="Webpack Logo" width="200px" />
-    <h3>Welcome to Webpack 5 starter </h3>
+    <!--Menu-->
+    <div class="sidebar">
+      <header class="sidebar-header">
+        <img class="icon" src="./img/burger.svg" alt="burger X" />
+        <img class="logo" src="./img/Group.svg" alt="logo" />
+        <img class="icon" src="./img/search.svg" alt="поиск" />
+      </header>
+
+      <div class="sidebar-content">
+        <ul class="sidebar__nav">
+          <li class="sidebar__nav-item">
+            <a href="#" class="sidebar__link">
+              <span class="sidebar__link-indicator"></span>
+              <span class="sidebar__link-text">Ремонт техники</span>
+            </a>
+          </li>
+          <li class="sidebar__nav-item">
+            <a href="#" class="sidebar__link">
+              <span class="sidebar__link-indicator"></span>
+              <span class="sidebar__link-text">Услуги и сервисы</span>
+            </a>
+          </li>
+          <li class="sidebar__nav-item">
+            <a href="#" class="sidebar__link">
+              <span class="sidebar__link-indicator"></span>
+              <span class="sidebar__link-text">Корпоративным клиентам</span>
+            </a>
+          </li>
+          <li class="sidebar__nav-item">
+            <a href="#" class="sidebar__link">
+              <span class="sidebar__link-indicator"></span>
+              <span class="sidebar__link-text">Продавцам техники</span>
+            </a>
+          </li>
+          <li class="sidebar__nav-item">
+            <a href="#" class="sidebar__link">
+              <span class="sidebar__link-indicator"></span>
+              <span class="sidebar__link-text">Партнерам</span>
+            </a>
+          </li>
+          <li class="sidebar__nav-item">
+            <a href="#" class="sidebar__link">
+              <span class="sidebar__link-indicator"></span>
+              <span class="sidebar__link-text">Производителям</span>
+            </a>
+          </li>
+          <li class="sidebar__nav-item">
+            <a href="#" class="sidebar__link">
+              <span class="sidebar__link-indicator"></span>
+              <span class="sidebar__link-text">Наши сервисные центры</span>
+            </a>
+          </li>
+          <li class="sidebar__nav-item">
+            <a href="#" class="sidebar__link">
+              <span class="sidebar__link-indicator"></span>
+              <span class="sidebar__link-text">Контакты</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-footer__icon">
+          <img class="icon" src="./img/profile.svg" alt="profile" />
+          <img class="icon" src="./img/chat copy.svg" alt="phone" />
+          <img class="icon" src="./img/chat.svg" alt="chat" />
+        </div>
+
+        <div class="sidebar-footer__contact">
+          <div class="sidebar-footer__email">mail@cps.com</div>
+          <div class="sidebar-footer__phone">8 800 890 8900</div>
+        </div>
+
+        <div class="sidebar-footer__lang">
+          <span class="lang lang--active"><button>RU</button></span>
+          <span class="lang"><button>EN</button></span>
+          <span class="lang"><button>CH</button></span>
+        </div>
+      </div>
+    </div>
+
+    <!--Header-->
+    <header class="site-header">
+      <div class="site-header__inner">
+        <div class="site-header__left">
+          <button class="icon" id="mainMenuOpen">
+            <img src="./img/burger 1.svg" alt="Меню" />
+          </button>
+          <div class="site-header__divider tablet-only"></div>
+          <div class="site-header__logo">
+            <a href="#"><img src="./img/Group.svg" alt="CPS logo" /></a>
+          </div>
+        </div>
+
+        <div class="site-header__divider-2 tablet-only"></div>
+
+        <div class="site-header__right">
+          <button class="icon tablet-only">
+            <img src="./img/chat copy.svg" alt="Телефон" />
+          </button>
+          <button class="icon tablet-only">
+            <img src="./img/chat.svg" alt="Чат" />
+          </button>
+          <button class="icon tablet-only">
+            <img src="./img/profile.svg" alt="Профиль" />
+          </button>
+
+          <div class="site-header__divider tablet-only"></div>
+          <button class="icon">
+            <img src="./img/repair.svg" alt="Заявка" />
+          </button>
+          <button class="icon">
+            <img src="./img/checkstatus.svg" alt="Статус" />
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!--Main-->
+    <main class="services-page">
+      <div class="services-page__top">
+        <h1 class="services-page__title">Услуги и сервисы</h1>
+
+        <nav class="services-page__actions">
+          <button class="services-page__actions-text">
+            Оставить заявку
+            <span class="icon">
+              <img src="./img/repair.svg" alt="Заявка" />
+            </span>
+          </button>
+          <button class="services-page__actions-text">
+            Статус ремонта
+            <span class="icon">
+              <img src="./img/checkstatus.svg" alt="Статус" />
+            </span>
+          </button>
+        </nav>
+      </div>
+
+      <ul class="tabs__list">
+        <li>
+          <button class="tabs__item tabs__item--active">
+            Ремонтируемые бренды
+          </button>
+        </li>
+        <li><button class="tabs__item">Ремонтируемые устройства</button></li>
+        <li><button class="tabs__item">Дополнительные услуги</button></li>
+        <li><button class="tabs__item">Цены на услуги</button></li>
+        <li><button class="tabs__item">Адреса сервисных центров</button></li>
+        <li><button class="tabs__item">Отзывы</button></li>
+      </ul>
+
+      <section class="service-content">
+        <div class="service-content__body">
+          <p class="service-content__text">
+            Мы являемся авторизованным сервисным центром по ремонту техники
+            Dell. Только у нас вы можете отремонтировать свой ноутбук Dell с
+            официальной гарантией производителя.
+          </p>
+          <p class="service-content__text">
+            Мы успешно работаем с 1992 года и заслужили репутацию надежного
+            партнера, что подтверждает большое количество постоянных клиентов.
+            Мы гордимся тем, что к нам обращаются по рекомендациям и, в свою
+            очередь, советуют нас родным и близким.
+          </p>
+
+          <button class="expand">
+            <img src="./img/expand (далее).svg" />
+            Читать далее
+          </button>
+        </div>
+        <img
+          class="service-content__images"
+          src="./img/MG_3223.svg"
+          alt="CPS Image"
+        />
+      </section>
+
+      <!--My-project-8-5-->
+      <!--Бренд-->
+      <div class="brands-section">
+        <h1 class="swiper-title">Ремонт техники различных брендов</h1>
+        <div class="swiper mySwiper-brands">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <a href="#" class="brands-card">
+                <img
+                  src="./img/lenovo logo.svg"
+                  alt="Lenovo"
+                  class="brands-card__logo"
+                />
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="brands-card">
+                <img
+                  src="./img/samsung logo.svg"
+                  alt="Samsung"
+                  class="brands-card__logo"
+                />
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="brands-card">
+                <img
+                  src="./img/iphone logo.svg"
+                  alt="iPhone"
+                  class="brands-card__logo"
+                />
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="brands-card">
+                <img
+                  src="./img/viewsonic logo.svg"
+                  alt="ViewSonic"
+                  class="brands-card__logo"
+                />
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="brands-card">
+                <img
+                  src="./img/bosch logo.svg"
+                  alt="Bosch"
+                  class="brands-card__logo"
+                />
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="brands-card">
+                <img
+                  src="./img/hp logo.svg"
+                  alt="HP"
+                  class="brands-card__logo"
+                />
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="brands-card">
+                <img
+                  src="./img/acer logo.svg"
+                  alt="Acer"
+                  class="brands-card__logo"
+                />
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="brands-card">
+                <img
+                  src="./img/sony logo.svg"
+                  alt="Sony"
+                  class="brands-card__logo"
+                />
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+
+            <div class="swiper-slide">
+              <a href="#" class="brands-card">
+                <img
+                  src="./img/lenovo logo.svg"
+                  alt="Lenovo"
+                  class="brands-card__logo"
+                />
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="brands-card">
+                <img
+                  src="./img/samsung logo.svg"
+                  alt="Samsung"
+                  class="brands-card__logo"
+                />
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="brands-card">
+                <img
+                  src="./img/iphone logo.svg"
+                  alt="iPhone"
+                  class="brands-card__logo"
+                />
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+        <button class="brands-section__expand" id="showBrands" type="button">
+          <img src="./img/expand.svg" alt="expand" />Показать все
+        </button>
+        <button
+          class="brands-section__expand"
+          id="hideBrands"
+          style="display: none"
+        >
+          <img src="./img/expand icon.svg" alt="expand" />Скрыть
+        </button>
+
+        <!--Техники-->
+        <h1 class="swiper-title">Ремонт различных видов техники</h1>
+        <div class="swiper mySwiper-devices">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <a href="#" class="devices-card">
+                <span class="devices-card__text">Ремонт ноутбуков</span>
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="devices-card">
+                <span class="devices-card__text">Ремонт планшетов</span>
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="devices-card">
+                <span class="devices-card__text">Ремонт ПК</span>
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="devices-card">
+                <span class="devices-card__text">Ремонт мониторов</span>
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+
+            <div class="swiper-slide">
+              <a href="#" class="devices-card">
+                <span class="devices-card__text">Ремонт ноутбуков .</span>
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="devices-card">
+                <span class="devices-card__text">Ремонт планшетов .</span>
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="devices-card">
+                <span class="devices-card__text">Ремонт ПК .</span>
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="devices-card">
+                <span class="devices-card__text">Ремонт мониторов .</span>
+                <img src="./img/go icon.svg" alt="arrow" class="arrow" />
+              </a>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+        <button class="brands-section__expand" id="showDevices">
+          <img src="./img/expand.svg" alt="expand" />Показать все
+        </button>
+        <button
+          class="brands-section__expand"
+          id="hideDevices"
+          style="display: none"
+        >
+          <img src="./img/expand icon.svg" alt="expand" />Скрыть
+        </button>
+
+        <!--Цены на услуги-->
+        <h1 class="swiper-title">цены на услуги</h1>
+
+        <div class="prices-table__header">
+          <span>Ремонтные услуги</span>
+          <span>Цена</span>
+          <span>Срок</span>
+          <span></span>
+        </div>
+        <div class="prices-table">
+          <div class="prices-table__row">
+            <span>Диагностика</span>
+            <span>Бесплатно</span>
+            <span>30 мин</span>
+            <button class="prices-table__goside">
+              ЗАКАЗАТЬ
+              <img
+                class="prices-table__goside-icon"
+                src="./img/goside.svg"
+                alt="goside"
+              />
+            </button>
+          </div>
+          <div class="prices-table__row">
+            <span>Замена дисплея</span>
+            <span>1 000 ₽</span>
+            <span>30-120 мин</span>
+            <button class="prices-table__goside">
+              ЗАКАЗАТЬ
+              <img
+                class="prices-table__goside-icon"
+                src="./img/goside.svg"
+                alt="goside"
+              />
+            </button>
+          </div>
+          <div class="prices-table__row">
+            <span>Замена полифонического динамика</span>
+            <span>1 000 ₽</span>
+            <span>30-120 мин</span>
+            <button class="prices-table__goside">
+              ЗАКАЗАТЬ
+              <img
+                class="prices-table__goside-icon"
+                src="./img/goside.svg"
+                alt="goside"
+              />
+            </button>
+          </div>
+          <div class="prices-table__row">
+            <span>Тестирование с выдачей технического заключения</span>
+            <span>1 000 ₽</span>
+            <span>30-120 мин</span>
+            <button class="prices-table__goside">
+              ЗАКАЗАТЬ
+              <img
+                class="prices-table__goside-icon"
+                src="./img/goside.svg"
+                alt="goside"
+              />
+            </button>
+          </div>
+          <div class="prices-table__row">
+            <span>Замена программного обеспечения</span>
+            <span>1 000 ₽</span>
+            <span>30-120 мин</span>
+            <button class="prices-table__goside">
+              ЗАКАЗАТЬ
+              <img
+                class="prices-table__goside-icon"
+                src="./img/goside.svg"
+                alt="goside"
+              />
+            </button>
+          </div>
+        </div>
+
+        <div class="swiper mySwiper-serviceprices">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <a href="#" class="serviceprices-card">
+                <span class="serviceprices-card__service"
+                  >Ремонтные услуги</span
+                >
+                <span class="serviceprices-card__name">Диагностика</span>
+                <span class="serviceprices-card__price-label">Цена</span>
+                <span class="serviceprices-card__price">Бесплатно</span>
+                <span class="serviceprices-card__time-label">Срок</span>
+                <div class="serviceprices-card__time-row">
+                  <div>
+                    <span class="serviceprices-card__time">30 мин</span>
+                  </div>
+                  <button class="serviceprices-card__goside">
+                    ЗАКАЗАТЬ
+                    <img
+                      class="serviceprices-card__goside-icon"
+                      src="./img/goside.svg"
+                      alt="goside"
+                    />
+                  </button>
+                </div>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="serviceprices-card">
+                <span class="serviceprices-card__service"
+                  >Ремонтные услуги</span
+                >
+                <span class="serviceprices-card__name">Замена дисплея</span>
+                <span class="serviceprices-card__price-label">Цена</span>
+                <span class="serviceprices-card__price">1 000 ₽</span>
+                <span class="serviceprices-card__time-label">Срок</span>
+                <div class="serviceprices-card__time-row">
+                  <div>
+                    <span class="serviceprices-card__time">30-120 мин</span>
+                  </div>
+                  <button class="serviceprices-card__goside">
+                    ЗАКАЗАТЬ
+                    <img
+                      class="serviceprices-card__goside-icon"
+                      src="./img/goside.svg"
+                      alt="goside"
+                    />
+                  </button>
+                </div>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a href="#" class="serviceprices-card">
+                <span class="serviceprices-card__service"
+                  >Ремонтные услуги</span
+                >
+                <span class="serviceprices-card__name"
+                  >Замена полифонического динамика</span
+                >
+                <span class="serviceprices-card__price-label">Цена</span>
+                <span class="serviceprices-card__price">1 000 ₽</span>
+                <span class="serviceprices-card__time-label">Срок</span>
+                <div class="serviceprices-card__time-row">
+                  <div>
+                    <span class="serviceprices-card__time">30-120 мин</span>
+                  </div>
+                  <button class="serviceprices-card__goside">
+                    ЗАКАЗАТЬ
+                    <img
+                      class="serviceprices-card__goside-icon"
+                      src="./img/goside.svg"
+                      alt="goside"
+                    />
+                  </button>
+                </div>
+              </a>
+            </div>
+
+            <div class="swiper-slide">
+              <a href="#" class="serviceprices-card">
+                <span class="serviceprices-card__service"
+                  >Ремонтные услуги</span
+                >
+                <span class="serviceprices-card__name"
+                  >Тестирование с выдачей технического заключения</span
+                >
+                <span class="serviceprices-card__price-label">Цена</span>
+                <span class="serviceprices-card__price">1 000 ₽</span>
+                <span class="serviceprices-card__time-label">Срок</span>
+                <div class="serviceprices-card__time-row">
+                  <div>
+                    <span class="serviceprices-card__time">30-120 мин</span>
+                  </div>
+                  <button class="serviceprices-card__goside">
+                    ЗАКАЗАТЬ
+                    <img
+                      class="serviceprices-card__goside-icon"
+                      src="./img/goside.svg"
+                      alt="goside"
+                    />
+                  </button>
+                </div>
+              </a>
+            </div>
+
+            <div class="swiper-slide">
+              <a href="#" class="serviceprices-card">
+                <span class="serviceprices-card__service"
+                  >Ремонтные услуги</span
+                >
+                <span class="serviceprices-card__name"
+                  >Замена программного обеспечения</span
+                >
+                <span class="serviceprices-card__price-label">Цена</span>
+                <span class="serviceprices-card__price">1 000 ₽</span>
+                <span class="serviceprices-card__time-label">Срок</span>
+                <div class="serviceprices-card__time-row">
+                  <div>
+                    <span class="serviceprices-card__time">30-120 мин</span>
+                  </div>
+                  <button class="serviceprices-card__goside">
+                    ЗАКАЗАТЬ
+                    <img
+                      class="serviceprices-card__goside-icon"
+                      src="./img/goside.svg"
+                      alt="goside"
+                    />
+                  </button>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+        <button class="brands-section__expand" id="showServicePrices">
+          <img src="./img/expand.svg" alt="expand" />Показать все
+        </button>
+        <button
+          class="brands-section__expand"
+          id="hideServicePrices"
+          style="display: none"
+        >
+          <img src="./img/expand icon.svg" alt="expand" />Скрыть
+        </button>
+
+        <div class="commercial-offer">
+          <p class="commercial-offer__text">
+            Все цены указаны с учетом НДС. Стоимость ремонта указана<br />на
+            единичную услугу. Для получения коммерческого<br />предложения на
+            постоянное обслуживание, оставьте заявку.
+          </p>
+          <button class="commercial-offer-more">
+            Получить коммерческое предложение<img
+              src="./img/more.svg"
+              alt="more"
+            />
+          </button>
+        </div>
+
+        <footer class="footer">
+          <span class="footer__left"
+            >© 2019<br />CPS Разработано командой Apesong</span
+          >
+          <span class="footer__policy">Политика конфиденциальности</span>
+          <span class="footer__offter"
+            >Информация, размещенная на данной странице,<br />не является
+            публичной офертой</span
+          >
+        </footer>
+      </div>
+    </main>
+
   </body>
 </html>
